@@ -39,7 +39,7 @@ A full-stack web application for managing students, teachers, courses, and enrol
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/Pralay2605Q/student-teacher-system.git
    cd student-teacher-system
    ```
 
@@ -143,4 +143,4 @@ This project is licensed under the MIT License.
 
 ## 📞 Support
 
-For support, email your-email@example.com or create an issue on GitHub.
+For support, email pralaykrishn321@gmail.com or create an issue on GitHub.
